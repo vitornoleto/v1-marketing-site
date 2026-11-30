@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V1 Marketing | Gestão de Tráfego Pago</title>
+<meta name="description" content="A V1 Marketing é uma agência especializada em gestão de tráfego pago. Estratégia, análise de dados e otimização de campanhas em Meta Ads e Google Ads para empresas que querem crescer.">
+<meta name="keywords" content="gestão de tráfego pago, agência de tráfego pago, Meta Ads, Google Ads, remarketing, anúncios online, V1 Marketing">
+<meta name="theme-color" content="#04060c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="V1 Marketing | Gestão de Tráfego Pago">
+<meta property="og:description" content="Transformamos investimento em anúncios em oportunidades reais de negócio.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="V1 Marketing, gestão de tráfego pago">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"V1 Marketing","description":"Agência especializada em gestão de tráfego pago: Meta Ads, Google Ads, remarketing e análise de dados.","sameAs":["https://www.instagram.com/conexao.v1/"],"serviceType":["Gestão de tráfego pago","Meta Ads","Google Ads","Remarketing","Análise de dados"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: confiante, técnica, enxuta. Uma empresa de performance, não um estúdio de posts.
+IDEA: a central de comando de campanhas. O site se comporta como um painel de controle vivo.
+PICTURE: um anúncio patrocinado em 3D cercado por indicadores de campanha, sobre uma rede de dados azul.
+COLOUR and TYPE: preto profundo, azul elétrico #2f6bff, branco, azuis escuros. Unbounded + Inter.
+LAYOUT: bandas escuras de ponta a ponta, composições assimétricas, uma linha de processo, CTA final em bloco.
+*/
+:root{color-scheme:dark;--bg:#04060c;--bg2:#070b16;--line:rgba(120,150,255,.14);--ink:#f3f6ff;--mute:#9aa6c4;--blue:#2f6bff;--blue2:#5b8cff;--deep:#0b1430;--glow:rgba(47,107,255,.45);--r:18px}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.05;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(30px,4.6vw,52px)}
+h3{font-size:18px;font-weight:600;line-height:1.25}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(72px,10vw,140px) 0;position:relative}
+.lead{color:var(--mute);font-size:17px;max-width:60ch}
+.label{display:inline-flex;align-items:center;gap:10px;color:var(--blue2);font-size:14px;font-weight:600;margin-bottom:22px}
+.label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 12px var(--blue)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 28px;border-radius:999px;font:600 15px Inter,sans-serif;cursor:pointer;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s,border-color .25s;position:relative;overflow:hidden;white-space:nowrap}
+.btn svg{width:18px;height:18px;transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-p{background:var(--blue);color:#fff;box-shadow:0 10px 40px -10px var(--glow),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 18px 50px -10px rgba(47,107,255,.7),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn-p::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn-p:hover::after{transform:translateX(120%)}
+.btn-g{border-color:rgba(255,255,255,.22);color:var(--ink);background:rgba(255,255,255,.03);backdrop-filter:blur(6px)}
+.btn-g:hover{border-color:var(--blue2);background:rgba(47,107,255,.1)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--blue2);outline-offset:3px}
+
+/* navegação */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.on{background:rgba(4,6,12,.78);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font:700 15px Unbounded,sans-serif}
+.logo svg{width:40px;height:40px;flex:none}
+.logo small{display:block;font:500 11px Inter,sans-serif;color:var(--mute)}
+.menu{display:flex;gap:30px;font-size:14px;color:var(--mute)}
+.menu a{transition:color .2s;padding:8px 0;white-space:nowrap}
+.menu a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;transition:transform .3s,opacity .3s}
+.nav.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;position:relative;overflow:hidden;padding:120px 0 80px}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 75% 45%,rgba(47,107,255,.22),transparent 70%),radial-gradient(40% 40% at 10% 100%,rgba(30,60,160,.25),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;width:100%}
+.hero h1{font-size:clamp(38px,6.2vw,84px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--blue2)}
+.hero .lead{margin:28px 0 40px;font-size:clamp(16px,1.5vw,19px)}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.ring{position:absolute;inset:4%;border-radius:50%;border:1px solid var(--line)}
+.ring.r2{inset:16%;border-style:dashed;border-color:rgba(91,140,255,.25);animation:spin 40s linear infinite}
+.ring.r3{inset:-6%;border-color:rgba(91,140,255,.08)}
+.ring i{position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:var(--blue2);box-shadow:0 0 14px var(--blue)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scroll-hint{position:absolute;bottom:28px;left:50%;translate:-50% 0;z-index:3;width:26px;height:42px;border:1px solid rgba(255,255,255,.25);border-radius:20px}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:3px;background:var(--blue2);animation:drop 1.8s infinite}
+@keyframes drop{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* cena do anúncio no hero */
+.scene{position:relative;aspect-ratio:1;max-width:540px;width:100%;justify-self:center;perspective:1200px}
+.scene .tilt{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .2s ease-out}
+.scene .bgv{position:absolute;inset:14%;width:72%;height:72%;opacity:.13;filter:blur(.5px)}
+.ad{position:absolute;left:22%;top:8%;width:56%;min-width:220px;border-radius:20px;background:#0a1020;border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 80px -20px rgba(0,0,0,.85),0 0 70px -10px var(--glow);overflow:hidden;transform:translateZ(40px)}
+.ad-h{display:flex;gap:10px;align-items:center;padding:12px 14px}
+.ad-h .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#8fb0ff);flex:none}
+.ad-h b{font-size:13px;display:block;line-height:1.2}.ad-h small{font-size:12px;color:var(--mute)}
+.ad-img{aspect-ratio:1/.86;position:relative;background:radial-gradient(70% 70% at 50% 40%,#16307a,#070c1c)}
+.ad-img svg{position:absolute;inset:0;width:100%;height:100%}
+.ad-img .pulse{transform-origin:150px 140px;animation:ripple 3s ease-out infinite}
+.ad-img .pulse.b{animation-delay:1.5s}
+@keyframes ripple{from{transform:scale(.3);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.ad-cta{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;font-size:12px;color:var(--mute);border-top:1px solid rgba(255,255,255,.06)}
+.ad-cta b{background:var(--blue);color:#fff;padding:8px 12px;border-radius:9px;white-space:nowrap;font-weight:600}
+.chip{position:absolute;display:flex;gap:10px;align-items:center;padding:10px 14px 10px 10px;border-radius:14px;background:rgba(10,16,34,.88);backdrop-filter:blur(10px);border:1px solid rgba(91,140,255,.28);font-size:13px;line-height:1.25;box-shadow:0 20px 40px -15px rgba(0,0,0,.8);transform:translateZ(90px);animation:float 6s ease-in-out infinite;white-space:nowrap}
+.chip b{display:block;font-weight:600}.chip small{display:block;color:var(--mute);font-size:12px}
+.chip .ci{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(47,107,255,.16);color:var(--blue2);flex:none}
+.chip .ci svg{width:18px;height:18px}
+.chip .ci.g{background:rgba(62,224,143,.12);color:#3ee08f}
+.c1{left:0;top:4%}.c2{right:-2%;top:32%;animation-delay:-2s}.c3{left:-2%;top:58%;animation-delay:-4s}.c4{right:0;bottom:-5%;animation-delay:-1s}
+.c3{animation:float 6s ease-in-out infinite -4s,notif 6s ease-in-out infinite}
+@keyframes float{50%{translate:0 -10px}}
+@keyframes notif{0%,8%{opacity:0;scale:.85}14%,85%{opacity:1;scale:1}95%,100%{opacity:0;scale:.9}}
+
+/* funil */
+.flow-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:60px;align-items:start}
+.stage .bar{height:var(--h);margin-top:calc(260px - var(--h));border-radius:18px;background:linear-gradient(180deg,rgba(47,107,255,.32),rgba(47,107,255,.04));border:1px solid rgba(91,140,255,.3);position:relative;overflow:hidden;padding:18px;margin-bottom:22px}
+.stage .bar .ico{margin:0;position:relative;z-index:1;background:rgba(4,6,12,.6)}
+.stage .bar i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#8fb0ff;box-shadow:0 0 10px var(--blue);animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(0);opacity:0}15%{opacity:1}to{transform:translateY(var(--d));opacity:0}}
+.stage h3{font-size:17px;margin-bottom:8px}
+.stage p{color:var(--mute);font-size:15px}
+.stage:not(:last-child) .bar::after{content:"";position:absolute;right:-12px;bottom:20px;width:8px;height:8px;border-top:2px solid var(--blue2);border-right:2px solid var(--blue2);transform:rotate(45deg);z-index:2}
+
+/* métricas */
+.mets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:56px}
+.met{background:var(--bg);padding:28px;transition:background .3s;position:relative}
+.met:hover{background:#0a1226}
+.met .k{display:block;font:800 clamp(26px,2.8vw,36px)/1 Unbounded,sans-serif;color:var(--blue2);margin-bottom:14px;transition:color .3s,text-shadow .3s}
+.met:hover .k{color:#fff;text-shadow:0 0 24px var(--blue)}
+.met b{display:block;font-size:15px;margin-bottom:8px}
+.met p{color:var(--mute);font-size:14px}
+.met .tag{display:inline-block;margin-bottom:16px;font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.mets-note{margin-top:22px;color:var(--mute);font-size:15px;max-width:70ch}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.pills span{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid rgba(91,140,255,.3);color:var(--blue2)}
+.pills span.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+
+/* faixa de canais */
+.strip{border-block:1px solid var(--line);overflow:hidden;background:var(--bg2)}
+.strip .track{display:flex;gap:56px;padding:22px 0;width:max-content;animation:marq 38s linear infinite;font:600 15px Unbounded,sans-serif;color:#5d6a8d}
+.strip span{display:flex;align-items:center;gap:56px;white-space:nowrap}
+.strip span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* quem somos */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,100px);align-items:end}
+.about .txt p+p{margin-top:18px}
+.about .txt{color:var(--mute);font-size:17px}
+.about .txt strong{color:var(--ink);font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:24px;grid-column:1/-1}
+.facts div{background:var(--bg);padding:28px}
+.facts b{display:block;font:600 16px Unbounded,sans-serif;margin-bottom:8px}
+.facts p{color:var(--mute);font-size:15px}
+
+/* serviços */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.svc{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.card{grid-column:span 2;position:relative;border-radius:var(--r);padding:32px;background:linear-gradient(180deg,rgba(20,32,70,.5),rgba(8,12,26,.6));border:1px solid var(--line);overflow:hidden;transition:transform .35s,border-color .35s;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+.card.big{grid-column:span 3;min-height:300px}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(47,107,255,.2),transparent 60%);opacity:0;transition:opacity .35s}
+.card:hover{transform:translateY(-6px);border-color:rgba(91,140,255,.45)}
+.card:hover::before{opacity:1}
+.card>*{position:relative}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(47,107,255,.12);border:1px solid rgba(91,140,255,.3);color:var(--blue2);margin-bottom:40px;transition:background .35s,color .35s}
+.card:hover .ico{background:var(--blue);color:#fff}
+.ico svg{width:24px;height:24px}
+.card h3{font-size:clamp(17px,1.6vw,21px);margin-bottom:12px}
+.card p{color:var(--mute);font-size:15px}
+
+/* diferencial */
+.diff{background:linear-gradient(180deg,var(--bg),var(--bg2) 30%,var(--bg2) 70%,var(--bg))}
+.diff-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:center}
+.pillars{margin-top:44px;display:grid;gap:4px}
+.pillar{display:flex;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);font-size:17px}
+.pillar svg{width:22px;height:22px;flex:none;color:var(--blue2)}
+.panel{position:relative;border-radius:24px;border:1px solid var(--line);background:linear-gradient(160deg,#0b1430,#050912);padding:22px;box-shadow:0 40px 100px -40px rgba(47,107,255,.5);transform:perspective(1400px) rotateY(-8deg) rotateX(4deg);transition:transform .6s}
+.panel:hover{transform:perspective(1400px) rotateY(0) rotateX(0)}
+.panel-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-size:13px;color:var(--mute)}
+.dots{display:flex;gap:6px}.dots i{width:9px;height:9px;border-radius:50%;background:#1c2748}
+.live{display:flex;align-items:center;gap:8px}.live::before{content:"";width:7px;height:7px;border-radius:50%;background:#3ee08f;box-shadow:0 0 10px #3ee08f;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{border-radius:14px;background:rgba(255,255,255,.03);border:1px solid rgba(120,150,255,.1);padding:16px}
+.tile small{display:block;color:var(--mute);font-size:13px;margin-bottom:12px}
+.tile.wide{grid-column:span 2}
+.tile.tall{grid-row:span 2}
+.sk{height:10px;border-radius:6px;background:linear-gradient(90deg,#1a2650,#2a3d7a);margin-top:8px}
+.bars{display:flex;align-items:flex-end;gap:7px;height:130px}
+.bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--blue2),#14306e);height:var(--h);transform-origin:bottom;transform:scaleY(.05);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.in .bars i{transform:scaleY(1)}
+.donut{width:100%;max-width:130px;aspect-ratio:1;margin:6px auto 0;display:block}
+.donut circle.v{stroke-dasharray:0 300;transition:stroke-dasharray 1.6s cubic-bezier(.2,.8,.2,1)}
+.in .donut circle.v{stroke-dasharray:190 300}
+.line svg{width:100%;height:70px;display:block}
+.line path.d{stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2s ease}
+.in .line path.d{stroke-dashoffset:0}
+.panel-note{margin-top:14px;font-size:13px;color:#5d6a8d;text-align:right}
+
+/* processo */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:70px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;top:27px;left:0;right:0;height:1px;background:var(--line)}
+.steps .prog{position:absolute;top:27px;left:0;height:1px;width:0;background:linear-gradient(90deg,var(--blue),var(--blue2));box-shadow:0 0 12px var(--blue);transition:width 2.2s ease}
+.steps.in .prog{width:100%}
+.step{padding-right:26px;position:relative}
+.step .n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid rgba(91,140,255,.4);font:700 15px Unbounded,sans-serif;color:var(--blue2);margin-bottom:28px;position:relative;transition:background .4s,color .4s}
+.step:hover .n{background:var(--blue);color:#fff;box-shadow:0 0 30px var(--glow)}
+.step h3{font-size:17px;margin-bottom:10px}
+.step p{color:var(--mute);font-size:15px}
+
+/* para quem */
+.who{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:start}
+.who-vis{position:sticky;top:110px;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#0a1124;border:1px solid var(--line)}
+.who-vis img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3) contrast(1.05)}
+.who-vis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(4,6,12,.9)),linear-gradient(0deg,rgba(47,107,255,.18),rgba(47,107,255,.18));mix-blend-mode:normal;pointer-events:none}
+.who-vis .ph{position:absolute;inset:0;display:grid;place-items:center}
+.who-vis .ph svg{width:100%;height:100%}
+.who-vis .cap{position:absolute;left:24px;right:24px;bottom:24px;z-index:2;font:600 18px Unbounded,sans-serif;line-height:1.25}
+.wants{list-style:none;padding:0;margin:44px 0 0}
+.wants li{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);font:600 clamp(19px,2.3vw,30px)/1.15 Unbounded,sans-serif;color:#7d89aa;transition:color .3s,padding .3s;cursor:default}
+.wants li svg{width:28px;height:28px;flex:none;color:var(--blue);opacity:0;transform:translateX(-10px);transition:.3s}
+.wants li:hover{color:var(--ink);padding-left:12px}
+.wants li:hover svg{opacity:1;transform:none}
+
+/* instagram */
+.ig{border-radius:28px;border:1px solid var(--line);background:radial-gradient(80% 120% at 100% 0%,rgba(47,107,255,.22),transparent 60%),var(--bg2);padding:clamp(32px,5vw,70px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:50px;align-items:center;overflow:hidden}
+.ig .lead{margin:20px 0 34px}
+.phone{justify-self:center;width:min(290px,100%);aspect-ratio:9/18;border-radius:40px;border:1px solid rgba(255,255,255,.14);background:#060a14;padding:14px;box-shadow:0 40px 90px -30px rgba(47,107,255,.55);transform:rotate(4deg);transition:transform .5s}
+.ig:hover .phone{transform:rotate(0)}
+.screen{height:100%;border-radius:28px;background:#0a0f1e;padding:22px 16px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.prof{display:flex;align-items:center;gap:12px}
+.prof .av{width:58px;height:58px;border-radius:50%;padding:2px;background:linear-gradient(135deg,var(--blue),#8fb0ff);flex:none}
+.prof .av div{width:100%;height:100%;border-radius:50%;background:#04060c;display:grid;place-items:center}
+.prof .av svg{width:30px;height:30px}
+.prof b{font-size:14px;display:block}.prof small{color:var(--mute);font-size:13px}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;flex:1}
+.grid9 i{border-radius:4px;background:linear-gradient(140deg,#0f1a3a,#0a1024);position:relative;overflow:hidden}
+.grid9 i:nth-child(3n+1){background:linear-gradient(140deg,#13245a,#091226)}
+.grid9 i:nth-child(4){background:linear-gradient(140deg,var(--blue),#122a66)}
+.grid9 i::after{content:"V1";position:absolute;inset:0;display:grid;place-items:center;font:800 13px Unbounded,sans-serif;color:rgba(255,255,255,.08)}
+.ig-btn{display:block;text-align:center;font-size:13px;font-weight:600;padding:10px;border-radius:10px;background:var(--blue)}
+
+/* conversão */
+.final{position:relative;overflow:hidden;text-align:center;border-top:1px solid var(--line)}
+.final::before{content:"";position:absolute;left:50%;top:100%;width:1100px;height:700px;translate:-50% -55%;background:radial-gradient(closest-side,rgba(47,107,255,.45),transparent);pointer-events:none}
+.final h2{font-size:clamp(32px,5.4vw,68px);max-width:16ch;margin:0 auto}
+.final .lead{margin:26px auto 42px}
+.final .btn{min-height:62px;padding:0 38px;font-size:16px}
+.big-v1{position:absolute;left:50%;bottom:-6vw;translate:-50% 0;font:800 clamp(160px,30vw,420px)/1 Unbounded,sans-serif;color:transparent;-webkit-text-stroke:1px rgba(91,140,255,.12);pointer-events:none;user-select:none;white-space:nowrap}
+
+/* rodapé */
+footer{border-top:1px solid var(--line);padding:64px 0 30px;background:#03050a}
+.foot{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.foot p{color:var(--mute);font-size:15px;margin-top:18px;max-width:36ch}
+.foot h4{font:600 13px Inter,sans-serif;color:var(--ink);margin:0 0 16px}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:15px;color:var(--mute)}
+.foot ul a:hover{color:var(--blue2)}
+.copy{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:#5d6a8d;font-size:13px}
+
+/* aviso */
+.toast{visibility:hidden;opacity:0;position:fixed;left:50%;bottom:24px;translate:-50% 140%;z-index:99;background:#0d1631;border:1px solid rgba(91,140,255,.4);border-radius:14px;padding:14px 20px;font-size:14px;max-width:min(92vw,440px);transition:translate .4s,opacity .4s,visibility .4s;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.toast.show{translate:-50% 0;visibility:visible;opacity:1}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:40;width:58px;height:58px;border-radius:50%;background:var(--blue);display:grid;place-items:center;box-shadow:0 12px 30px -6px var(--glow);transition:transform .3s,opacity .3s;opacity:0;pointer-events:none;transform:scale(.8)}
+.wa-float.on{opacity:1;pointer-events:auto;transform:none}
+.wa-float.on:hover{transform:scale(1.08)}
+.wa-float svg{width:26px;height:26px}
+
+/* revelar ao rolar */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+@media(max-width:1120px){
+  .menu,.nav .wrap>.btn{display:none}
+  .burger{display:block}
+  .nav.open{background:rgba(4,6,12,.97)}
+  .nav.open .menu{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;padding:10px max(5vw,18px) 26px;background:rgba(4,6,12,.97);border-bottom:1px solid var(--line)}
+  .nav.open .menu a{padding:16px 0;font-size:17px;border-bottom:1px solid var(--line);color:var(--ink)}
+}
+@media(max-width:1000px){
+  .hero .wrap,.about,.diff-grid,.who,.ig{grid-template-columns:minmax(0,1fr)}
+  .scene{max-width:460px}
+  .flow-head{grid-template-columns:minmax(0,1fr)}
+  .flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}
+  .stage:nth-child(2) .bar::after{display:none}
+  .mets{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card,.card.big{grid-column:span 1}
+  .card.big:first-child{grid-column:1/-1}
+  .steps{grid-template-columns:minmax(0,1fr);gap:34px}
+  .steps::before,.steps .prog{top:0;bottom:0;left:27px;right:auto;width:1px;height:auto}
+  .steps .prog{height:0}.steps.in .prog{width:1px;height:100%;transition:height 2.2s ease}
+  .step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:0}
+  .step .n{margin:0}
+  .who-vis{position:relative;top:0;aspect-ratio:16/10}
+  .panel{transform:none}
+  .foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot>div:first-child{grid-column:1/-1}
+}
+@media(max-width:600px){
+.hero h1{font-size:min(38px,9.4vw)}
+.btn{max-width:100%;white-space:normal;text-align:center;line-height:1.3;padding:12px 22px}
+  .hero{padding-top:100px}
+  .scene{max-width:380px}
+  .chip{font-size:12px;padding:8px 10px 8px 8px}.chip .ci{width:28px;height:28px}.chip small{display:none}
+  .c1{top:2%}.c4{display:none}
+  .flow{grid-template-columns:minmax(0,1fr)}
+  .stage .bar{height:96px;width:var(--w);margin-top:0}
+  .stage .bar::after{display:none}
+  .mets{grid-template-columns:minmax(0,1fr)}
+  .ctas .btn{width:100%}
+  .svc{grid-template-columns:minmax(0,1fr)}
+  .facts{grid-template-columns:minmax(0,1fr)}
+  .pgrid{grid-template-columns:minmax(0,1fr)}
+  .tile.wide{grid-column:auto}
+  .tile.tall{grid-row:auto}
+  .phone{width:240px}
+  .final .btn{width:100%;padding:0 20px}
+  .scroll-hint{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb0ff"/><stop offset=".5" stop-color="#2f6bff"/><stop offset="1" stop-color="#0d2a7a"/></linearGradient>
+    <symbol id="v1" viewBox="0 0 100 100">
+      <path d="M8 18h17l17 46 17-46h17L50 86h-16z" fill="url(#gv)"/>
+      <path d="M70 18h22v68H76V34l-9 4z" fill="#f3f6ff"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#topo" class="logo" aria-label="V1 Marketing, início"><svg><use href="#v1"/></svg><span>V1 MARKETING<small>Gestão de tráfego pago</small></span></a>
+    <nav class="menu" id="menu" aria-label="Navegação principal">
+      <a href="#quem-somos">Quem somos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#servicos">O que fazemos</a>
+      <a href="#metricas">Métricas</a>
+      <a href="#processo">Processo</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-p js-wa" href="#contato">Falar com a V1<svg><use href="#arrow"/></svg></a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="topo">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="label rv">Gestão de tráfego pago em Meta Ads e Google Ads</div>
+      <h1 class="rv d1">SEU PRÓXIMO NÍVEL DE <em>CRESCIMENTO</em> COMEÇA AQUI.</h1>
+      <p class="lead rv d2">Transformamos investimento em anúncios em oportunidades reais de negócio. Estratégia, inteligência e gestão de tráfego para empresas que querem crescer.</p>
+      <div class="ctas rv d3">
+        <a class="btn btn-p js-wa" href="#contato">QUERO CRESCER COM A V1<svg><use href="#arrow"/></svg></a>
+        <a class="btn btn-g" href="#quem-somos">CONHEÇA NOSSO TRABALHO</a>
+      </div>
+    </div>
+    <div class="scene rv d2" aria-hidden="true">
+      <div class="tilt" id="tilt">
+        <div class="ring r3"></div>
+        <div class="ring"><i></i></div>
+        <div class="ring r2"><i></i></div>
+        <svg class="bgv" viewBox="0 0 100 100"><use href="#v1"/></svg>
+        <div class="ad">
+          <div class="ad-h"><span class="av"></span><div><b>Sua empresa</b><small>Patrocinado</small></div></div>
+          <div class="ad-img">
+            <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice">
+              <circle class="pulse" cx="150" cy="140" r="60" fill="none" stroke="#5b8cff" stroke-width="2"/>
+              <circle class="pulse b" cx="150" cy="140" r="60" fill="none" stroke="#5b8cff" stroke-width="2"/>
+              <circle cx="150" cy="140" r="70" fill="none" stroke="rgba(143,176,255,.35)" stroke-width="1.5"/>
+              <circle cx="150" cy="140" r="44" fill="none" stroke="rgba(143,176,255,.5)" stroke-width="1.5"/>
+              <circle cx="150" cy="140" r="18" fill="#2f6bff"/>
+              <circle cx="150" cy="140" r="6" fill="#fff"/>
+              <path d="M150 52v30M150 198v30M62 140h30M208 140h30" stroke="#8fb0ff" stroke-width="2" stroke-linecap="round"/>
+              <g fill="#8fb0ff" opacity=".8"><circle cx="70" cy="70" r="5"/><circle cx="232" cy="84" r="4"/><circle cx="84" cy="226" r="4"/><circle cx="224" cy="214" r="5"/><circle cx="40" cy="160" r="3"/><circle cx="262" cy="150" r="3"/></g>
+              <path d="M70 70L132 126M232 84L166 128M84 226L134 154M224 214L166 154" stroke="rgba(143,176,255,.25)" stroke-dasharray="3 5"/>
+            </svg>
+          </div>
+          <div class="ad-cta"><span>WhatsApp</span><b>Enviar mensagem</b></div>
+        </div>
+        <div class="chip c1"><span class="ci g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Campanha ativa</b><small>Meta Ads</small></span></div>
+        <div class="chip c2"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg></span><span><b>Público segmentado</b><small>Região, idade e interesses</small></span></div>
+        <div class="chip c3"><span class="ci g"><svg><use href="#wa"/></svg></span><span><b>Nova conversa iniciada</b><small>via anúncio</small></span></div>
+        <div class="chip c4"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span><b>Otimização contínua</b><small>Google Ads</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="band" id="quem-somos">
+  <div class="wrap about">
+    <div>
+      <div class="label rv">Quem somos</div>
+      <h2 class="rv d1">MAIS DO QUE ANÚNCIOS. ESTRATÉGIA PARA CRESCER.</h2>
+    </div>
+    <div class="txt rv d2">
+      <p>A <strong>V1 Marketing</strong> é uma agência especializada em gestão de tráfego pago. Ajudamos empresas a alcançar novos públicos, atrair potenciais clientes e transformar investimentos em oportunidades de vendas.</p>
+      <p>Unimos estratégia, análise de dados e otimização constante para construir campanhas alinhadas aos objetivos de cada negócio.</p>
+    </div>
+    <div class="facts rv d3">
+      <div><b>Equipe dedicada</b><p>Profissionais focados exclusivamente em tráfego pago e performance.</p></div>
+      <div><b>Estrutura própria</b><p>Ferramentas, rotinas de análise e acompanhamento de cada conta.</p></div>
+      <div><b>Processo definido</b><p>Do diagnóstico à escala, cada etapa tem método e responsável.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="como-funciona" style="padding-top:0">
+  <div class="wrap">
+    <div class="flow-head">
+      <div><div class="label rv">Como o tráfego pago funciona</div><h2 class="rv d1">DO ANÚNCIO AO CLIENTE.</h2></div>
+      <p class="lead rv d2">O tráfego pago coloca sua empresa na frente das pessoas certas. Nosso trabalho é acompanhar cada etapa da jornada para saber exatamente onde ajustar: no anúncio, no público, na oferta ou no atendimento.</p>
+    </div>
+    <div class="flow" id="flow"></div>
+  </div>
+</section>
+
+<section class="band" id="servicos" style="padding-top:0">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><div class="label rv">O que fazemos</div><h2 class="rv d1">Tudo o que sua empresa precisa para anunciar com estratégia.</h2></div>
+    </div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="band diff" id="diferencial">
+  <div class="wrap diff-grid">
+    <div>
+      <div class="label rv">Nosso diferencial</div>
+      <h2 class="rv d1">RESULTADOS NÃO ACONTECEM POR ACASO.</h2>
+      <div class="pillars" id="pillars"></div>
+    </div>
+    <div class="panel rv d2" id="panel" aria-hidden="true">
+      <div class="panel-top"><div class="dots"><i></i><i></i><i></i></div><span class="live">Gerenciador de anúncios</span></div>
+      <div class="pgrid">
+        <div class="tile wide"><div class="pills"><span class="on">CPM</span><span>CTR</span><span>CPC</span><span>CPL</span></div><small>Custo por resultado por período</small><div class="bars" id="bars"></div></div>
+        <div class="tile tall"><small>Verba por campanha</small>
+          <svg class="donut" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="#16224a" stroke-width="12"/><circle class="v" cx="50" cy="50" r="38" fill="none" stroke="#2f6bff" stroke-width="12" stroke-linecap="round" transform="rotate(-90 50 50)"/><circle cx="50" cy="50" r="24" fill="none" stroke="#5b8cff" stroke-width="2" stroke-dasharray="3 4" opacity=".6"/></svg>
+          <div class="sk" style="width:80%"></div><div class="sk" style="width:55%"></div>
+        </div>
+        <div class="tile wide line"><small>Taxa de cliques ao longo do tempo</small>
+          <svg viewBox="0 0 300 70" preserveAspectRatio="none"><defs><linearGradient id="lf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6bff" stop-opacity=".35"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></linearGradient></defs><path d="M0 60 C30 55 45 40 70 44 S120 30 140 34 190 16 215 22 265 8 300 6 V70 H0Z" fill="url(#lf)"/><path class="d" d="M0 60 C30 55 45 40 70 44 S120 30 140 34 190 16 215 22 265 8 300 6" fill="none" stroke="#5b8cff" stroke-width="2.5"/></svg>
+        </div>
+      </div>
+      <p class="panel-note">Ilustração do painel de acompanhamento</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="metricas">
+  <div class="wrap">
+    <div class="label rv">Métricas que acompanhamos</div>
+    <h2 class="rv d1">NÃO OLHAMOS UMA MÉTRICA SOZINHA.</h2>
+    <div class="mets" id="mets"></div>
+    <p class="mets-note rv">Cada número conta uma parte da história. É olhando todos juntos que descobrimos se o que precisa mudar é o criativo, o público, a oferta ou o processo comercial.</p>
+  </div>
+</section>
+
+<section class="band" id="processo" style="padding-top:0">
+  <div class="wrap">
+    <div class="label rv">Nosso processo</div>
+    <h2 class="rv d1">Método claro, do primeiro dia à escala.</h2>
+    <div class="steps rv" id="steps"><div class="prog"></div></div>
+  </div>
+</section>
+
+<section class="band" id="para-quem" style="padding-top:0">
+  <div class="wrap who">
+    <div class="who-vis rv" id="whoVis">
+      <div class="cap">Negócios que querem crescer com estratégia.</div>
+    </div>
+    <div>
+      <div class="label rv">Para quem é a V1?</div>
+      <h2 class="rv d1">EMPRESAS QUE NÃO QUEREM FICAR PARADAS.</h2>
+      <p class="lead rv d2" style="margin-top:22px">Atendemos empresas que desejam:</p>
+      <ul class="wants" id="wants"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="instagram" style="padding-top:0">
+  <div class="wrap">
+    <div class="ig rv">
+      <div>
+        <div class="label">Instagram</div>
+        <h2>Acompanhe os bastidores da V1.</h2>
+        <p class="lead">Conteúdos sobre tráfego pago, estratégia e o dia a dia da agência. Veja de perto como pensamos e trabalhamos.</p>
+        <a class="btn btn-p" href="https://www.instagram.com/conexao.v1/" target="_blank" rel="noopener"><svg style="width:20px;height:20px"><use href="#ig"/></svg>ACOMPANHE A V1 NO INSTAGRAM</a>
+      </div>
+      <a class="phone" href="https://www.instagram.com/conexao.v1/" target="_blank" rel="noopener" aria-label="Abrir o perfil @conexao.v1 no Instagram">
+        <div class="screen">
+          <div class="prof"><div class="av"><div><svg><use href="#v1"/></svg></div></div><div><b>conexao.v1</b><small>V1 Marketing</small></div></div>
+          <span class="ig-btn">Ver perfil</span>
+          <div class="grid9"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band final" id="contato">
+  <div class="big-v1" aria-hidden="true">V1</div>
+  <div class="wrap" style="position:relative">
+    <div class="label rv">Vamos conversar</div>
+    <h2 class="rv d1">SUA EMPRESA ESTÁ PRONTA PARA O PRÓXIMO NÍVEL?</h2>
+    <p class="lead rv d2">Vamos entender o momento da sua empresa e descobrir como o tráfego pago pode ajudar no seu crescimento.</p>
+    <div class="rv d3"><a class="btn btn-p js-wa" href="#contato"><svg style="width:22px;height:22px"><use href="#wa"/></svg>QUERO FALAR COM A V1</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#topo" class="logo"><svg><use href="#v1"/></svg><span>V1 MARKETING<small>Gestão de tráfego pago</small></span></a>
+        <p>Agência especializada em gestão de tráfego pago. Estratégia, dados e otimização constante para empresas que querem crescer.</p>
+      </div>
+      <div><h4>Navegação</h4><ul><li><a href="#quem-somos">Quem somos</a></li><li><a href="#servicos">O que fazemos</a></li><li><a href="#diferencial">Diferencial</a></li><li><a href="#processo">Processo</a></li></ul></div>
+      <div><h4>Serviços</h4><ul><li>Meta Ads</li><li>Google Ads</li><li>Remarketing</li><li>Análise de dados</li></ul></div>
+      <div><h4>Contato</h4><ul><li><a href="https://www.instagram.com/conexao.v1/" target="_blank" rel="noopener">Instagram @conexao.v1</a></li><li><a class="js-wa" href="#contato">WhatsApp comercial</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© <span id="yr"></span> V1 Marketing. Todos os direitos reservados.</span><span>Gestão de tráfego pago</span></div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="#contato" aria-label="Falar com a V1 no WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ===== CONFIGURAÇÃO =====
+   Coloque aqui o número do WhatsApp comercial com DDI + DDD, só números.
+   Exemplo de formato: 5563900000000  */
+const CONFIG = {
+  whatsapp: "",
+  mensagem: "Olá! Vim pelo site da V1 Marketing e quero entender como o tráfego pago pode ajudar minha empresa.",
+  /* Foto real para a seção "Para quem é a V1?" (caminho do arquivo, ex.: "img/empresas.jpg"). Vazio = arte gráfica. */
+  fotoParaQuem: ""
+};
+
+const $ = s => document.querySelector(s);
+const ico = {
+  traf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
+  meta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 15c0-5 2.5-8 4.7-8 3.6 0 5.5 10 9 10 2 0 3.3-1.6 3.3-4.2C20 9 18.4 7 16.4 7 12.8 7 11 17 7 17c-2.4 0-4-1-4-2z"/></svg>',
+  goog:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></svg>',
+  remk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/><circle cx="12" cy="12" r="2.5"/></svg>',
+  data:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>'
+};
+const services = [
+  ['traf','GESTÃO DE TRÁFEGO PAGO','Planejamento, criação, gerenciamento e otimização de campanhas para atrair clientes e gerar oportunidades comerciais.',1],
+  ['meta','META ADS','Estratégias de anúncios no Instagram e Facebook para alcançar o público certo e gerar conversões.',1],
+  ['goog','GOOGLE ADS','Campanhas estratégicas para posicionar empresas diante de pessoas que já estão procurando seus produtos ou serviços.'],
+  ['remk','REMARKETING','Estratégias para impactar novamente pessoas que já demonstraram interesse na empresa.'],
+  ['data','ESTRATÉGIA E ANÁLISE DE DADOS','Acompanhamento de métricas, análise de desempenho e otimização contínua das campanhas.']
+];
+$('#svc').innerHTML = services.map((s,i)=>`<article class="card rv d${i%3+1}${s[3]?' big':''}"><div class="ico">${ico[s[0]]}</div><div><h3>${s[1]}</h3><p>${s[2]}</p></div></article>`).join('');
+
+const pillars = ['Estratégia personalizada para cada negócio.','Decisões orientadas por dados.','Acompanhamento e otimização constante.','Equipe especializada em tráfego pago.'];
+$('#pillars').innerHTML = pillars.map((p,i)=>`<div class="pillar rv d${i+1}"><svg><use href="#check"/></svg>${p}</div>`).join('');
+
+$('#bars').innerHTML = [32,45,38,56,50,64,58,72,68,84,78,92].map((h,i)=>`<i style="--h:${h}%;transition-delay:${i*60}ms"></i>`).join('');
+
+const steps = [['DIAGNÓSTICO','Entendemos o negócio, o mercado e os objetivos da empresa.'],['PLANEJAMENTO','Desenvolvemos a estratégia de anúncios de acordo com cada realidade.'],['EXECUÇÃO','Configuramos e colocamos as campanhas em funcionamento.'],['OTIMIZAÇÃO','Analisamos os dados e trabalhamos continuamente para melhorar o desempenho.'],['ESCALA','Identificamos oportunidades para ampliar os resultados.']];
+$('#steps').insertAdjacentHTML('beforeend', steps.map((s,i)=>`<div class="step"><div class="n">0${i+1}</div><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join(''));
+
+const wants = ['Atrair novos clientes.','Aumentar as oportunidades de vendas.','Fortalecer sua presença digital.','Expandir para novos mercados.','Crescer com estratégias de anúncios.'];
+$('#wants').innerHTML = wants.map((w,i)=>`<li class="rv d${i%4+1}">${w}<svg><use href="#arrow"/></svg></li>`).join('');
+
+const words = ['Meta Ads','Google Ads','Instagram','Facebook','Campanhas para WhatsApp','Geração de leads','Remarketing','Públicos segmentados','Rede de Pesquisa','Análise de métricas','Otimização de campanhas'];
+
+const flow = [
+  ['meta','Anúncio','Sua empresa aparece para quem tem o perfil do seu cliente no Instagram, Facebook ou Google.',260,'100%',12],
+  ['traf','Interesse','A pessoa clica, visita o perfil, o site ou chama no WhatsApp.',205,'82%',8],
+  ['wa','Contato','O interesse vira um lead ou uma conversa com a sua equipe.',150,'64%',5],
+  ['data','Cliente','Seu atendimento transforma a oportunidade em venda. Acompanhamos esse retorno com você.',105,'46%',2]
+];
+const waIco = '<svg viewBox="0 0 24 24"><use href="#wa"/></svg>';
+$('#flow').innerHTML = flow.map((f,i)=>{
+  const dots = Array.from({length:f[5]},(_,k)=>`<i style="left:${8+((k*37+i*13)%84)}%;--d:${f[3]+20}px;animation-duration:${2.4+(k%4)*.5}s;animation-delay:${-(k*.45)}s"></i>`).join('');
+  return `<div class="stage rv d${i+1}" style="--h:${f[3]}px;--w:${f[4]}"><div class="bar">${dots}<div class="ico">${f[0]==='wa'?waIco:ico[f[0]]}</div></div><h3>${f[1]}</h3><p>${f[2]}</p></div>`;
+}).join('');
+
+const mets = [
+  ['CPM','Custo por mil impressões','Quanto custa mostrar o anúncio mil vezes. Indica se está caro alcançar o seu público.','Anúncio'],
+  ['CTR','Taxa de cliques','De cada 100 pessoas que viram o anúncio, quantas clicaram. Mostra se o criativo chama atenção.','Anúncio'],
+  ['CPC','Custo por clique','Quanto você paga, em média, por cada clique no anúncio.','Interesse'],
+  ['FREQ.','Frequência','Quantas vezes a mesma pessoa viu o anúncio. Alta demais sinaliza desgaste do criativo.','Anúncio'],
+  ['CPL','Custo por lead','Quanto custa cada contato, cadastro ou conversa iniciada no WhatsApp.','Contato'],
+  ['CONV.','Taxa de conversão','Quantas das pessoas que clicaram realmente viraram contato ou compra.','Contato'],
+  ['CPA','Custo por aquisição','Quanto custa conquistar cada cliente ou venda.','Cliente'],
+  ['ROAS','Retorno sobre o investimento em anúncios','Quanto voltou em receita para cada real investido em anúncios.','Cliente']
+];
+$('#mets').innerHTML = mets.map((m,i)=>`<div class="met rv d${i%4+1}"><span class="tag">${m[3]}</span><span class="k">${m[0]}</span><b>${m[1]}</b><p>${m[2]}</p></div>`).join('');
+$('#track').innerHTML = [...words,...words].map(w=>`<span>${w}</span>`).join('');
+
+/* imagem da seção para quem é */
+const wv = $('#whoVis');
+if (CONFIG.fotoParaQuem) {
+  const img = new Image(); img.alt = 'Empresários e equipes em seus negócios'; img.loading = 'lazy'; img.src = CONFIG.fotoParaQuem; wv.prepend(img);
+} else {
+  const cells = Array.from({length:48},(_,i)=>{const x=i%6,y=Math.floor(i/6),on=[3,8,9,14,15,16,20,21,22,23,27,28,29,33,34,35,40,41,46].includes(i);return `<rect x="${x*50+6}" y="${y*50+6}" width="38" height="38" rx="8" fill="${on?'#2f6bff':'#0f1834'}" opacity="${on?(.35+((i*7)%10)/16):1}"/>`}).join('');
+  wv.insertAdjacentHTML('afterbegin',`<div class="ph"><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">${cells}<path d="M20 360 L80 290 L130 310 L190 220 L240 180 L290 60" fill="none" stroke="#8fb0ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="290" cy="60" r="7" fill="#fff"/></svg></div>`);
+}
+
+/* WhatsApp */
+const toast = $('#toast'); let tt;
+const show = m => { toast.textContent = m; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(()=>toast.classList.remove('show'), 4200); };
+const num = CONFIG.whatsapp.replace(/\D/g,'');
+document.querySelectorAll('.js-wa').forEach(a=>{
+  if (num) { a.href = `https://wa.me/${num}?text=${encodeURIComponent(CONFIG.mensagem)}`; a.target = '_blank'; a.rel = 'noopener'; }
+  else a.addEventListener('click', e => { if (a.closest('#contato')) e.preventDefault(); show('Número do WhatsApp ainda não configurado. Edite CONFIG.whatsapp no código do site.'); });
+});
+
+/* navegação */
+const nav = $('#nav'), burger = $('#burger');
+const waf = document.querySelector('.wa-float');
+const onScroll = () => { nav.classList.toggle('on', scrollY > 30); waf.classList.toggle('on', scrollY > innerHeight*.7); };
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+burger.addEventListener('click', () => { const o = nav.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
+$('#yr').textContent = new Date().getFullYear();
+
+/* revelar ao rolar */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv,.panel').forEach(el => io.observe(el));
+
+/* brilho seguindo o mouse nos cards */
+document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX-r.left)+'px'); c.style.setProperty('--my', (e.clientY-r.top)+'px'); }));
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* monograma com profundidade */
+const tilt = $('#tilt');
+if (!reduce && matchMedia('(pointer:fine)').matches) {
+  addEventListener('pointermove', e => { const x = e.clientX/innerWidth-.5, y = e.clientY/innerHeight-.5; tilt.style.transform = `rotateY(${x*18}deg) rotateX(${-y*18}deg)`; }, {passive:true});
+}
+
+/* rede de partículas */
+const cv = $('#net'), ctx = cv.getContext('2d');
+let W, H, pts = [], mouse = {x:-999,y:-999}, raf, visible = true;
+const size = () => {
+  const d = Math.min(devicePixelRatio||1, 2);
+  W = cv.clientWidth; H = cv.clientHeight; cv.width = W*d; cv.height = H*d; ctx.setTransform(d,0,0,d,0,0);
+  const n = Math.round(Math.min(110, W*H/14000));
+  pts = Array.from({length:n}, () => ({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.25, vy:(Math.random()-.5)*.25, r:Math.random()*1.6+.4}));
+};
+const draw = () => {
+  ctx.clearRect(0,0,W,H);
+  const L = 130;
+  for (let i=0;i<pts.length;i++){
+    const p = pts[i];
+    if (!reduce){ p.x+=p.vx; p.y+=p.vy; if(p.x<0||p.x>W)p.vx*=-1; if(p.y<0||p.y>H)p.vy*=-1; }
+    for (let j=i+1;j<pts.length;j++){
+      const q = pts[j], dx = p.x-q.x, dy = p.y-q.y, d = Math.hypot(dx,dy);
+      if (d<L){ ctx.strokeStyle = `rgba(91,140,255,${(1-d/L)*.22})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y); ctx.stroke(); }
+    }
+    const dm = Math.hypot(p.x-mouse.x, p.y-mouse.y);
+    if (dm<180){ ctx.strokeStyle = `rgba(143,176,255,${(1-dm/180)*.5})`; ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(mouse.x,mouse.y); ctx.stroke(); }
+    ctx.fillStyle = dm<180 ? '#8fb0ff' : 'rgba(120,160,255,.7)';
+    ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,7); ctx.fill();
+  }
+  if (!reduce && visible) raf = requestAnimationFrame(draw);
+};
+const ro = new ResizeObserver(() => { size(); if (reduce) draw(); });
+ro.observe(cv);
+cv.parentElement.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); mouse.x = e.clientX-r.left; mouse.y = e.clientY-r.top; });
+cv.parentElement.addEventListener('pointerleave', () => { mouse.x = mouse.y = -999; });
+const heroIo = new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible && !reduce) draw(); });
+heroIo.observe(cv);
+}
+</script>
+</body>
+</html>
