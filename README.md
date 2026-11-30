@@ -19,9 +19,8 @@ No fim do `index.html`, dentro do `<script>`, edite o objeto `CONFIG`:
 - `mensagem`: mensagem pré-preenchida no WhatsApp.
 - `fotoParaQuem`: caminho de uma foto real em `img/` (ex.: `img/empresas.jpg`).
 
-Quando houver domínio próprio, adicione no `<head>`:
-`<link rel="canonical" href="https://SEUDOMINIO/">` e `<meta property="og:url" content="https://SEUDOMINIO/">`,
-e troque `/og-image.png` pelo endereço completo nas tags `og:image` e `twitter:image`.
+Hoje `canonical`, `og:url`, `og:image` e `twitter:image` apontam para https://v1-marketing-site.vercel.app.
+Quando houver domínio próprio, troque esse endereço pelo novo domínio nessas quatro tags.
 
 ## Publicação
 
